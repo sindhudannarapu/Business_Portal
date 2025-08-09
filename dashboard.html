@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f0f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #6A0DAD;
+            color: white;
+            padding: 15px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            background-color: white;
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #6A0DAD;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"], textarea, input[type="file"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #6A0DAD;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #5a0996;
+        }
+    </style>
+</head>
+<body>
+    
+<header>
+    <h1><center>Business Dashboard</center></h1>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="showcase.html">View Showcase</a>
+    </nav>
+</header>
+
+<section>
+    <form id="businessForm" onsubmit="event.preventDefault(); saveBusiness();">
+        <h2>Business Profile</h2>
+
+        <p><label>Company Name</label><br>
+        <input type="text" id="companyName" placeholder="Company Name"></p>
+
+        <p><label>Company Tagline</label><br>
+        <input type="text" id="tagline" placeholder="Tagline"></p>
+
+        <p><label>Company Description</label><br>
+        <textarea id="description" placeholder="Company Description"></textarea></p>
+
+        <p><label>Upload Marketing Materials:</label>
+        <input type="file" id="fileUpload" multiple>
+        <div class="uploaded-files" id="fileList"></div></p>
+
+        <p><button type="submit">Save Profile</button></p>
+        <br><br>
+        <button type="button" onclick="window.location.href='application.html'">Apply for Service / Partnership</button>
+    </form>
+</section>
+
+<script>
+    function saveBusiness() {
+        alert("Business profile saved (demo).");
+    }
+</script>
+
+</body>
+</html>
